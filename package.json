@@ -1,0 +1,61 @@
+{
+  "name": "agent-fabric",
+  "version": "1.0.0",
+  "description": "Multi-agent AI system with parallel execution, tiered LLM routing, and full interface",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "api": "tsx src/interfaces/api/server.ts",
+    "cli": "tsx src/interfaces/cli/index.ts",
+    "web": "cd src/interfaces/web && npm run dev",
+    "mcp": "tsx src/interfaces/mcp/server.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "multi-agent",
+    "orchestration",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.16.0",
+    "@google/generative-ai": "^0.21.0",
+    "@graphql-tools/schema": "^10.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "bull": "^4.12.0",
+    "commander": "^11.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.0",
+    "graphql": "^15.8.0",
+    "graphql-yoga": "^5.0.0",
+    "groq-sdk": "^0.5.0",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.3.2",
+    "mongodb": "^6.3.0",
+    "openai": "^4.28.0",
+    "pg": "^8.11.3",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.16.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.19.35",
+    "@types/pg": "^8.10.9",
+    "@types/uuid": "^9.0.8",
+    "@types/ws": "^8.5.10",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
